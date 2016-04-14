@@ -62,9 +62,9 @@ camelia@dell:~/Documents/MONGODB/bin$ ./mongod --dbpath /home/camelia/Documents/
 
 
 
-![](http://picpaste.com/pics/SCREENSHOT_ROBOMONGO_1.1460584465.png)
+![](http://picpaste.com/pics/SCREENSHOT_ROBOMONGO_1.1460618154.png)
 
-[Screenshot_data_1](http://picpaste.com/pics/SCREENSHOT_ROBOMONGO_1.1460584465.png)
+
 
 
 
